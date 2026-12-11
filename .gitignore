@@ -1,0 +1,7 @@
+# Local secrets and generated artifacts
+.env
+__pycache__/
+*.pyc
+results/
+scratch/
+.pytest_cache/

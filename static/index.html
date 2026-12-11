@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMS Tutor in 160 Characters</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main class="stage">
+  <aside class="side">
+    <h1>SMS&nbsp;Tutor</h1>
+    <p class="tag">in 160 characters</p>
+    <ul class="facts">
+      <li>O-Level Maths · Combined Science · Geography</li>
+      <li>English · Shona · isiNdebele</li>
+      <li>Every reply ≤ 160 characters</li>
+      <li>CAIMEX-only AI · local web app</li>
+    </ul>
+    <div class="health" id="health">checking CAIMEX…</div>
+    <div class="hints">
+      <p>Try:</p>
+      <button class="chip" data-fill="A right-angled triangle has short sides of 9 cm and 12 cm. How long is the longest side?">Pythagoras (EN)</button>
+      <button class="chip" data-fill="Gadzirisa 7x + 5 = 40.">Linear equation (SN)</button>
+      <button class="chip" data-fill="Yini uphawu lwe-potassium?">Element symbol (ND)</button>
+      <button class="chip" data-fill="explain again">explain again</button>
+      <button class="chip" data-fill="next">next</button>
+    </div>
+  </aside>
+
+  <section class="phone">
+    <header class="phone-head">
+      <div class="contact">
+        <div class="avatar">ST</div>
+        <div>
+          <div class="cname">SMS Tutor</div>
+          <div class="cstatus" id="session-tag">new conversation</div>
+        </div>
+      </div>
+      <div class="head-actions">
+        <select id="lang" title="Reply language">
+          <option value="auto">Auto language</option>
+          <option value="en">English</option>
+          <option value="sn">Shona</option>
+          <option value="nd">isiNdebele</option>
+        </select>
+        <button id="reset" class="ghost" title="Start a new conversation">＋ New</button>
+      </div>
+    </header>
+
+    <div class="chat" id="chat" aria-live="polite"></div>
+
+    <div class="error" id="error" hidden></div>
+
+    <footer class="composer">
+      <button id="mic" class="mic" title="Speak your prompt (speech-to-text by CAIMEX)">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 15a3.5 3.5 0 0 0 3.5-3.5V6a3.5 3.5 0 1 0-7 0v5.5A3.5 3.5 0 0 0 12 15zm5.5-3.5a5.5 5.5 0 0 1-11 0H4.8a7.2 7.2 0 0 0 6.3 7.1V22h1.8v-3.4a7.2 7.2 0 0 0 6.3-7.1h-1.7z"/></svg>
+      </button>
+      <input id="text" type="text" placeholder="Type your question…" autocomplete="off" maxlength="500">
+      <button id="send" class="send">Send</button>
+    </footer>
+    <div class="mic-status" id="mic-status"></div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
